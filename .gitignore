@@ -1,0 +1,25 @@
+# Local datasets, predictions and fitted models
+/data/
+/outputs/
+*.csv
+!/results/model_comparison_results.csv
+*.pkl
+*.pickle
+*.joblib
+/submission_group_*.pdf
+/group_001/
+*.zip
+
+# Jupyter and Python
+.ipynb_checkpoints/
+*.executed.ipynb
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+
+# Operating system metadata
+.DS_Store
+__MACOSX/
